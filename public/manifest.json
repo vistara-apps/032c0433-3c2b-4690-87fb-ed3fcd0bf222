@@ -1,0 +1,14 @@
+{
+  "name": "VibeCaster",
+  "description": "VibeCaster is a Base Mini App built with Zara.",
+  "image": "https://dummyimage.com/1200x628/0a0b0d/ffffff.png&text=OG",
+  "external_url": "https://032c0433-3c2b-4690-87fb-ed3fcd0bf222.vistara.dev",
+  "properties": {
+    "app": {
+      "name": "VibeCaster",
+      "description": "VibeCaster is a Base Mini App built with Zara.",
+      "url": "https://032c0433-3c2b-4690-87fb-ed3fcd0bf222.vistara.dev",
+      "icon": "https://0co.to/images/zara-2.png"
+    }
+  }
+}
