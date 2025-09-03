@@ -1,0 +1,59 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-text-primary;
+    font-feature-settings: "rlig" 1, "calt" 1;
+  }
+}
+
+@layer components {
+  .container {
+    @apply max-w-lg px-4 mx-auto w-full;
+  }
+  
+  .card {
+    @apply bg-surface border border-white/10 rounded-lg shadow-card;
+  }
+  
+  .btn {
+    @apply px-4 py-2 rounded-md font-medium transition-all duration-150 focus:outline-none focus:ring-2 focus:ring-primary/50;
+  }
+  
+  .btn-primary {
+    @apply btn bg-primary hover:bg-primary/90 text-white;
+  }
+  
+  .btn-accent {
+    @apply btn bg-accent hover:bg-accent/90 text-black;
+  }
+  
+  .btn-ghost {
+    @apply btn bg-transparent hover:bg-surface text-text-primary;
+  }
+  
+  .input {
+    @apply bg-surface border border-white/10 rounded-md px-3 py-2 text-text-primary placeholder:text-text-secondary focus:outline-none focus:ring-2 focus:ring-primary/50;
+  }
+  
+  .gradient-text {
+    @apply bg-gradient-to-r from-gradient-start to-gradient-end bg-clip-text text-transparent;
+  }
+  
+  .hero-glow {
+    background: linear-gradient(135deg, hsl(260, 100%, 60%) 0%, hsl(220, 85%, 45%) 50%, hsl(200, 100%, 50%) 100%);
+    filter: blur(100px);
+    opacity: 0.3;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
