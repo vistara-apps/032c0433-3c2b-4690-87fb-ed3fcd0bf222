@@ -16,6 +16,7 @@ module.exports = {
         'text-secondary': 'hsl(220, 10%, 70%)',
         'gradient-start': 'hsl(260, 100%, 60%)',
         'gradient-end': 'hsl(200, 100%, 50%)',
+        'border': 'hsla(220, 10%, 70%, 0.1)',
       },
       borderRadius: {
         'lg': '16px',
